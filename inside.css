@@ -1,0 +1,13 @@
+.outer {
+    background-color: blue;
+    height: 400px;
+    width: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.inter {
+    background-color:black;
+    height: 100px;
+    width:100px;
+}
